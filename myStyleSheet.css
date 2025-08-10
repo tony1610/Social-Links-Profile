@@ -1,0 +1,190 @@
+:root{
+--White: hsl(0, 0%, 100%);
+
+--Grey700: hsl(0, 0%, 20%);
+--Grey800: hsl(0, 0%, 12%);
+--Grey900: hsl(0, 0%, 8%);
+
+--Green: hsl(75, 94%, 57%);
+
+
+/* FONTS */
+
+--fs-body: .875rem;
+--fs-heading: 2.5rem;
+--fs-subHeading: 2rem;
+--fs-small-heading: 1.5rem;
+
+--ff-body: "Inter", sans-serif;
+
+--fw-regular: 400;
+--fw-semi-bold: 600;
+--fw-bold: 700;
+}
+
+/* //////////////////////////////////
+                                    RESET
+//////////////////////////////////*/
+
+@layer reset {
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body{
+    margin: 0;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul,
+ol,
+li,
+a {
+  list-style: '';
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button{
+    cursor: pointer;
+    outline: none;
+    border: none;
+}
+}
+/* //////////////////////////////////
+                                    END OF RESET
+//////////////////////////////////*/
+
+/* //////////////////////////////////
+                                    GLOBAL
+//////////////////////////////////*/
+
+body{
+    font-family: var(--ff-body);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-regular);
+    color: var(--White);
+    
+    display: grid;
+    place-content: center;
+    
+    background-color: var(--Grey900);
+
+    min-height: 100vh;
+}
+
+/* //////////////////////////////////
+                                    END OF GLOBAL
+//////////////////////////////////*/
+
+/* ///////////////////////////////   CONTAINER */
+
+.container{    
+    max-width: 90rem;
+
+    border-radius: 3em;
+    box-shadow: .25rem .25rem .5rem rgba(132, 132, 132, 0.531);
+
+    overflow: hidden;
+}   
+/* ////////////////////////   END OF CONTAINER */
+
+/* ////////////////////////   CARD */
+
+.developer-card{
+    background-color: var(--Grey800);
+
+    padding: 1.875rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img{
+    border-radius: 100%;
+    width: 5.625rem;
+
+    margin-block: .625rem;
+
+    box-shadow: 0 0 .25rem rgba(148, 147, 147, 0.573);
+}
+
+.card-heading-name{
+    font-size: var(--fs-small-heading);
+    margin-block: .5rem;
+}
+
+.card-location{
+    color: var(--Green);
+    font-weight: var(--fw-semi-bold);
+    
+    margin-block: 0 .5rem;
+}
+
+.card-developer-highlights{
+    margin-block: 1rem;
+}
+
+.card-btn{
+    color: var(--White);
+    background-color: var(--Grey700);
+     font-weight: var(--fw-bold);
+
+    margin-block: .5rem;
+
+    width: 100%;
+
+    padding: 1rem;
+
+    border-radius: 1em;
+
+    transition: all 500ms ease-in-out;
+}
+
+.card-btn:hover,
+.card-btn:focus{
+    color: var(--Grey900);
+    background-color: var(--Green);
+}
+
+/* ////////////////////////   END OF CARD */
+
+.attribution{
+    margin-top: 2rem;
+}
